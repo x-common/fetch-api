@@ -1,0 +1,56 @@
+{
+  "name": "fetch-api",
+  "version": "1.0.0",
+  "description": "A lightweight TypeScript API client using native fetch API as an alternative to axios",
+  "main": "dist/index.js",
+  "module": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsc --watch",
+    "clean": "rm -rf dist",
+    "prepublishOnly": "npm run clean && npm run build",
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "docs": "typedoc",
+    "docs:html": "typedoc --options typedoc-html.json",
+    "docs:watch": "typedoc --watch",
+    "docs:clean": "rm -rf docs docs-html",
+    "docs:build": "npm run docs:clean && npm run docs && npm run docs:html",
+    "docs:serve": "cd docs-html && python3 -m http.server 8080"
+  },
+  "keywords": [
+    "api-client",
+    "fetch",
+    "http",
+    "typescript",
+    "axios-alternative",
+    "rest-client",
+    "http-client"
+  ],
+  "author": "Your Name <your.email@example.com>",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/x-common/fetch-api.git"
+  },
+  "bugs": {
+    "url": "https://github.com/x-common/fetch-api/issues"
+  },
+  "homepage": "https://github.com/x-common/fetch-api#readme",
+  "engines": {
+    "node": ">=16.0.0"
+  },
+  "dependencies": {
+    "typescript": "^5.9.3"
+  },
+  "devDependencies": {
+    "jsdoc": "^4.0.5",
+    "typedoc": "^0.28.14",
+    "typedoc-plugin-markdown": "^4.9.0"
+  }
+}

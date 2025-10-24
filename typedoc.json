@@ -1,0 +1,98 @@
+{
+  "entryPoints": [
+    "libs/index.ts"
+  ],
+  "out": "docs",
+  "name": "Fetch API Client",
+  "readme": "README.md",
+  "exclude": [
+    "**/*.test.ts",
+    "**/*.spec.ts",
+    "node_modules/**/*"
+  ],
+  "excludePrivate": false,
+  "excludeProtected": false,
+  "excludeExternals": true,
+  "excludeNotDocumented": false,
+  "includeVersion": true,
+  "treatWarningsAsErrors": false,
+  "blockTags": [
+    "@param",
+    "@returns",
+    "@throws",
+    "@example",
+    "@since",
+    "@deprecated",
+    "@see",
+    "@author",
+    "@version",
+    "@description",
+    "@template"
+  ],
+  "modifierTags": [
+    "@public",
+    "@private",
+    "@protected",
+    "@internal",
+    "@readonly",
+    "@override",
+    "@virtual",
+    "@sealed",
+    "@static",
+    "@abstract"
+  ],
+  "sort": [
+    "source-order"
+  ],
+  "kindSortOrder": [
+    "Document",
+    "Project",
+    "Module",
+    "Namespace",
+    "Enum",
+    "EnumMember",
+    "Class",
+    "Interface",
+    "TypeAlias",
+    "Constructor",
+    "Property",
+    "Variable",
+    "Function",
+    "Accessor",
+    "Method",
+    "Parameter",
+    "TypeParameter",
+    "TypeLiteral",
+    "CallSignature",
+    "ConstructorSignature",
+    "IndexSignature",
+    "GetSignature",
+    "SetSignature"
+  ],
+  "categorizeByGroup": false,
+  "defaultCategory": "Other",
+  "categoryOrder": [
+    "Client",
+    "Core",
+    "Types",
+    "Constants",
+    "Interceptors",
+    "*"
+  ],
+  "searchInComments": true,
+  "searchInDocuments": true,
+  "cleanOutputDir": true,
+  "titleLink": "https://github.com/your-username/fetch-api",
+  "navigationLinks": {
+    "GitHub": "https://github.com/your-username/fetch-api",
+    "NPM": "https://www.npmjs.com/package/fetch-api"
+  },
+  "sidebarLinks": {
+    "GitHub": "https://github.com/your-username/fetch-api",
+    "Issues": "https://github.com/your-username/fetch-api/issues"
+  },
+  "githubPages": false,
+  "hideGenerator": false,
+  "customCss": "",
+  "theme": "default"
+}

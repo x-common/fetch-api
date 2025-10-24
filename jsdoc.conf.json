@@ -1,0 +1,32 @@
+{
+  "source": {
+    "include": [
+      "./libs/",
+      "./index.ts",
+      "./README.md"
+    ],
+    "includePattern": "\\.(js|ts)$",
+    "exclude": [
+      "node_modules/",
+      "dist/",
+      "**/*.test.ts",
+      "**/*.spec.ts"
+    ]
+  },
+  "opts": {
+    "destination": "./docs/",
+    "recurse": true,
+    "readme": "./README.md"
+  },
+  "plugins": [
+    "plugins/markdown"
+  ],
+  "templates": {
+    "cleverLinks": false,
+    "monospaceLinks": false
+  },
+  "metadata": {
+    "title": "Fetch API Client Documentation",
+    "description": "A lightweight TypeScript API client using native fetch API as an alternative to axios"
+  }
+}
